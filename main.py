@@ -17,6 +17,7 @@ def main() -> None:
         os.makedirs("output", exist_ok=True)
         output_path = os.path.join("output", "entry.txt")
 
+    assert 1 <= len(ENTRY) <= 160 and "\n" not in ENTRY
     with open(output_path, "w", encoding="utf-8") as entry_file:
         entry_file.write(ENTRY + "\n")
 
